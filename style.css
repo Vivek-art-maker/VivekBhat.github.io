@@ -630,3 +630,103 @@ h2, #about h2{
         flex-direction:column;
     }
 }
+
+/* ---- Case study extras (Personal Care Sales Report) ---- */
+.project-questions{
+    border:2px solid rgba(255,255,255,.5);
+    background:rgba(255,255,255,.08);
+    padding:28px 30px;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+.project-questions h3{
+    color:#ffffff;
+    font-family:'Muli', sans-serif;
+    font-size:16px;
+    font-weight:800;
+    letter-spacing:1px;
+    margin-bottom:16px;
+}
+.project-questions ol{
+    padding-left:20px;
+}
+.project-questions li{
+    color:#ffffff;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:12px;
+}
+.project-detail.wide{
+    max-width:1300px;
+}
+.solution-figure{
+    margin:0 0 50px;
+}
+.solution-figure img{
+    width:100%;
+    border:6px solid rgba(255,255,255,.5);
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    display:block;
+}
+.solution-figure figcaption{
+    text-align:center;
+    color:#ffffff;
+    font-weight:700;
+    margin-top:12px;
+}
+.kpi-row{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:16px;
+    margin-bottom:50px;
+}
+.kpi{
+    border:2px solid rgba(255,255,255,.5);
+    background:rgba(255,255,255,.08);
+    padding:20px 14px;
+    text-align:center;
+}
+.kpi strong{
+    display:block;
+    color:#ffffff;
+    font-family:'Merriweather', serif;
+    font-size:26px;
+    margin-bottom:6px;
+}
+.kpi span{
+    color:#ffffff;
+    opacity:.9;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:700;
+}
+.solution-columns{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+.solution-columns h2{
+    color:#ffffff;
+    font-family:'Muli', sans-serif;
+    font-size:20px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-align:left;
+    margin:0 0 16px;
+}
+.solution-columns li{
+    color:#ffffff;
+    opacity:.95;
+    font-size:16px;
+    line-height:1.75;
+    margin-bottom:12px;
+}
+.solution-actions{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+}
+@media(max-width:900px){
+    .kpi-row{ grid-template-columns:repeat(2, 1fr); }
+    .solution-columns{ grid-template-columns:1fr; gap:10px; }
+}
